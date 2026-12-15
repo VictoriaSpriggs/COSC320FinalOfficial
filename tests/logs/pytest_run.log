@@ -1,0 +1,13 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /Users/tori/Downloads/VictoriaS-COSC 320/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/tori/Downloads/VictoriaS-COSC 320
+plugins: anyio-4.16.0
+collecting ... collected 4 items
+
+tests/test_data_checks.py::test_real_dataset_minima_and_integrity PASSED [ 25%]
+tests/test_handchecked.py::test_eight_handchecked_cases_and_cut_deletion PASSED [ 50%]
+tests/test_random_and_metamorphic.py::test_twenty_five_seeded_graphs_oracle_and_conditional_metamorphic PASSED [ 75%]
+tests/test_random_and_metamorphic.py::test_empty_and_malformed_inputs_rejected PASSED [100%]
+
+============================== 4 passed in 0.08s ===============================

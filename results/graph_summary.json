@@ -1,0 +1,47 @@
+{
+  "V": 30,
+  "physical_connections": 52,
+  "directed_arcs": 98,
+  "adj_list_entries": 128,
+  "adj_matrix_cells": 900,
+  "density": 0.112644,
+  "constrained_comparison": {
+    "origin": "V01",
+    "destination": "V20",
+    "max_transfers": 1,
+    "unconstrained_cost": 19.0,
+    "unconstrained_path": [
+      "V01",
+      "V02",
+      "V03",
+      "V04",
+      "V05",
+      "V06",
+      "V07",
+      "V17",
+      "V18",
+      "V20"
+    ],
+    "constrained_cost": 19.0,
+    "constrained_path": [
+      "V01",
+      "V02",
+      "V03",
+      "V04",
+      "V05",
+      "V06",
+      "V07",
+      "V17",
+      "V18",
+      "V20"
+    ],
+    "transfers_used": 1
+  },
+  "cut_verification": {
+    "base_components": 1,
+    "bridge_checks": [],
+    "ap_checks": [],
+    "non_bridge_sample_id": "E01",
+    "non_bridge_no_split": true
+  }
+}

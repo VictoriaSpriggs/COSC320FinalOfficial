@@ -1,0 +1,6 @@
+intervention_id,description,components,delta_components,reachable_pairs,newly_unreachable_pairs,od_deltas_min
+I1_bridge_closure,Bridge edge pair removal,1,0,870,0,{'V01->V20': 0.0; 'V30->V29': 0.0; 'V02->V10': 0.0; 'V04->V19': 0.0}
+I2_noncritical_edge,Non-bridge edge removal,1,0,870,0,{'V01->V20': 3.5; 'V30->V29': 0.0; 'V02->V10': 0.0; 'V04->V19': 0.0}
+I3_directional_arc,Directional arc removal (V12->V11),1,0,870,0,{'V01->V20': 0.0; 'V30->V29': 0.0; 'V02->V10': 0.0; 'V04->V19': 0.0}
+I4_rail_delay_2x,2x travel time on light_rail,1,0,870,0,{'V01->V20': 3.5; 'V30->V29': 0.0; 'V02->V10': 5.0; 'V04->V19': 3.0}
+I5_articulation_node,Articulation point removal,1,0,812,58,{'V01->V20': 2.5; 'V30->V29': 0.0; 'V02->V10': 2.0; 'V04->V19': 2.5}

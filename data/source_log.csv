@@ -1,0 +1,84 @@
+source_id,record_type,record_id,source_name,url_or_ref,retrieval_date,method,notes
+SRC_MTA_LRL,vertex,V01,MTA Maryland Light RailLink,https://www.mta.maryland.gov/schedule/lightrail,2026-12-03,GTFS/Schedule stop lookup,Baltimore Penn Station Light RailLink stop
+SRC_MTA_LRL,vertex,V02,MTA Maryland Light RailLink,https://www.mta.maryland.gov/schedule/lightrail,2026-12-03,GTFS/Schedule stop lookup,North Ave Light RailLink stop
+SRC_MTA_LRL,vertex,V03,MTA Maryland Light RailLink,https://www.mta.maryland.gov/schedule/lightrail,2026-12-03,GTFS/Schedule stop lookup,Mount Royal / MICA Light RailLink stop
+SRC_MTA_LRL,vertex,V04,MTA Maryland Light RailLink,https://www.mta.maryland.gov/schedule/lightrail,2026-12-03,GTFS/Schedule stop lookup,Cultural Center Light RailLink stop
+SRC_MTA_LRL,vertex,V05,MTA Maryland Light RailLink,https://www.mta.maryland.gov/schedule/lightrail,2026-12-03,GTFS/Schedule stop lookup,Centre Street Light RailLink stop
+SRC_MTA_LRL,vertex,V06,MTA Maryland Light RailLink,https://www.mta.maryland.gov/schedule/lightrail,2026-12-03,GTFS/Schedule stop lookup,Lexington Market Light RailLink stop
+SRC_MTA_LRL,vertex,V07,MTA Maryland Light RailLink,https://www.mta.maryland.gov/schedule/lightrail,2026-12-03,GTFS/Schedule stop lookup,University Center / Baltimore St Light RailLink stop
+SRC_MTA_LRL,vertex,V08,MTA Maryland Light RailLink,https://www.mta.maryland.gov/schedule/lightrail,2026-12-03,GTFS/Schedule stop lookup,Charles Center Light RailLink stop
+SRC_MTA_LRL,vertex,V09,MTA Maryland Light RailLink,https://www.mta.maryland.gov/schedule/lightrail,2026-12-03,GTFS/Schedule stop lookup,Convention Center Light RailLink stop
+SRC_MTA_LRL,vertex,V10,MTA Maryland Light RailLink,https://www.mta.maryland.gov/schedule/lightrail,2026-12-03,GTFS/Schedule stop lookup,Camden Yards Light RailLink stop
+SRC_MTA_BUS,vertex,V11,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,GTFS/Schedule stop lookup,Penn Station Bus Bay A stop
+SRC_MTA_BUS,vertex,V12,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,GTFS/Schedule stop lookup,Charles & North bus stop
+SRC_MTA_BUS,vertex,V13,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,GTFS/Schedule stop lookup,Charles & Mount Royal bus stop
+SRC_MTA_BUS,vertex,V14,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,GTFS/Schedule stop lookup,Charles & Chase bus stop
+SRC_MTA_BUS,vertex,V15,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,GTFS/Schedule stop lookup,Charles & Madison bus stop
+SRC_MTA_BUS,vertex,V16,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,GTFS/Schedule stop lookup,Charles & Saratoga bus stop
+SRC_MTA_BUS,vertex,V17,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,GTFS/Schedule stop lookup,Charles & Baltimore bus stop
+SRC_MTA_BUS,vertex,V18,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,GTFS/Schedule stop lookup,Charles & Lombard bus stop
+SRC_MTA_BUS,vertex,V19,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,GTFS/Schedule stop lookup,Charles & Pratt bus stop
+SRC_MTA_BUS,vertex,V20,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,GTFS/Schedule stop lookup,Light & Pratt (Inner Harbor) bus stop
+SRC_MTA_BUS,vertex,V21,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,GTFS/Schedule stop lookup,Howard & Saratoga bus stop
+SRC_MTA_BUS,vertex,V22,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,GTFS/Schedule stop lookup,Howard & Fayette bus stop
+SRC_MTA_BUS,vertex,V23,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,GTFS/Schedule stop lookup,Howard & Pratt bus stop
+SRC_MTA_BUS,vertex,V24,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,GTFS/Schedule stop lookup,Paca & Baltimore bus stop
+SRC_MTA_BUS,vertex,V25,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,GTFS/Schedule stop lookup,Paca & Pratt bus stop
+SRC_MTA_BUS,vertex,V26,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,GTFS/Schedule stop lookup,Eutaw & Biddle bus stop
+SRC_MTA_BUS,vertex,V27,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,GTFS/Schedule stop lookup,Eutaw & Madison bus stop
+SRC_MTA_BUS,vertex,V28,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,GTFS/Schedule stop lookup,Eutaw & Fayette bus stop
+SRC_MTA_BUS,vertex,V29,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,GTFS/Schedule stop lookup,Pratt & President bus stop
+SRC_MTA_BUS,vertex,V30,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,GTFS/Schedule stop lookup,Fulton & North transfer point
+SRC_MTA_LRL,edge,E01,MTA Maryland Light RailLink,https://www.mta.maryland.gov/schedule/lightrail,2026-12-03,Official schedule lookup,Penn Station to North Ave runtime
+SRC_MTA_LRL,edge,E02,MTA Maryland Light RailLink,https://www.mta.maryland.gov/schedule/lightrail,2026-12-03,Official schedule lookup,North Ave to Mount Royal runtime
+SRC_MTA_LRL,edge,E03,MTA Maryland Light RailLink,https://www.mta.maryland.gov/schedule/lightrail,2026-12-03,Official schedule lookup,Mount Royal to Cultural Center runtime
+SRC_MTA_LRL,edge,E04,MTA Maryland Light RailLink,https://www.mta.maryland.gov/schedule/lightrail,2026-12-03,Official schedule lookup,Cultural Center to Centre Street runtime
+SRC_MTA_LRL,edge,E05,MTA Maryland Light RailLink,https://www.mta.maryland.gov/schedule/lightrail,2026-12-03,Official schedule lookup,Centre Street to Lexington Market runtime
+SRC_MTA_LRL,edge,E06,MTA Maryland Light RailLink,https://www.mta.maryland.gov/schedule/lightrail,2026-12-03,Official schedule lookup,Lexington Market to University Center runtime
+SRC_MTA_LRL,edge,E07,MTA Maryland Light RailLink,https://www.mta.maryland.gov/schedule/lightrail,2026-12-03,Official schedule lookup,University Center to Charles Center runtime
+SRC_MTA_LRL,edge,E08,MTA Maryland Light RailLink,https://www.mta.maryland.gov/schedule/lightrail,2026-12-03,Official schedule lookup,Charles Center to Convention Center runtime
+SRC_MTA_LRL,edge,E09,MTA Maryland Light RailLink,https://www.mta.maryland.gov/schedule/lightrail,2026-12-03,Official schedule lookup,Convention Center to Camden Yards runtime
+SRC_WALK_XFER,edge,E10,Station Transfer Protocol,transfer_protocol_2026_12_03,2026-12-03,Assumed transfer buffer,Penn Station platform to Bus Bay A walk
+SRC_MTA_BUS,edge,E11,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,Official schedule lookup,Bus Bay A to Charles & North one-way arc
+SRC_MTA_BUS,edge,E12,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,Official schedule lookup,Charles & North to Charles & Mount Royal one-way arc
+SRC_MTA_BUS,edge,E13,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,Official schedule lookup,Charles & Mount Royal to Charles & Chase one-way arc
+SRC_MTA_BUS,edge,E14,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,Official schedule lookup,Charles & Chase to Charles & Madison one-way arc
+SRC_MTA_BUS,edge,E15,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,Official schedule lookup,Charles & Madison to Charles & Saratoga one-way arc
+SRC_MTA_BUS,edge,E16,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,Official schedule lookup,Charles & Saratoga to Charles & Baltimore one-way arc
+SRC_MTA_BUS,edge,E17,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,Official schedule lookup,Charles & Baltimore to Charles & Lombard one-way arc
+SRC_MTA_BUS,edge,E18,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,Official schedule lookup,Charles & Lombard to Charles & Pratt one-way arc
+SRC_MTA_BUS,edge,E19,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,Official schedule lookup,Charles & Pratt to Light & Pratt runtime
+SRC_MAP_CHECK,edge,E20,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,Mount Royal to Charles & Mount Royal connector
+SRC_MAP_CHECK,edge,E21,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,Cultural Center to Charles & Chase connector
+SRC_MAP_CHECK,edge,E22,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,Centre Street to Charles & Madison connector
+SRC_WALK_XFER,edge,E23,Station Transfer Protocol,transfer_protocol_2026_12_03,2026-12-03,Assumed transfer buffer,Charles Center station to Charles & Baltimore stop
+SRC_MAP_CHECK,edge,E24,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,Lexington Market to Howard & Fayette connector
+SRC_MTA_BUS,edge,E25,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,Official schedule lookup,Howard & Saratoga to Howard & Fayette runtime
+SRC_MTA_BUS,edge,E26,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,Official schedule lookup,Howard & Fayette to Howard & Pratt runtime
+SRC_MTA_BUS,edge,E27,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,Official schedule lookup,Eutaw & Biddle to Eutaw & Madison runtime
+SRC_MTA_BUS,edge,E28,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,Official schedule lookup,Eutaw & Madison to Eutaw & Fayette runtime
+SRC_MAP_CHECK,edge,E29,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,Eutaw & Fayette to Howard & Fayette connector
+SRC_MAP_CHECK,edge,E30,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,Lexington Market to Eutaw & Fayette connector
+SRC_MAP_CHECK,edge,E31,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,Lexington Market to Paca & Baltimore connector
+SRC_MTA_BUS,edge,E32,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,Official schedule lookup,Paca & Baltimore to Paca & Pratt runtime
+SRC_MAP_CHECK,edge,E33,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,Camden Yards to Paca & Pratt connector
+SRC_MAP_CHECK,edge,E34,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,Charles & Pratt to Howard & Pratt connector
+SRC_MTA_BUS,edge,E35,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,Official schedule lookup,Light & Pratt to Pratt & President runtime
+SRC_MTA_BUS,edge,E36,MTA Maryland Local Bus,https://www.mta.maryland.gov/schedule,2026-12-03,Official schedule lookup,North Ave Light Rail to Fulton & North runtime
+SRC_MAP_CHECK,edge,E37,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,North Ave Light Rail to Charles & North connector
+SRC_WALK_XFER,edge,E38,Station Transfer Protocol,transfer_protocol_2026_12_03,2026-12-03,Assumed transfer buffer,University Center to Charles & Baltimore walk
+SRC_MAP_CHECK,edge,E39,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,Convention Center to Charles & Lombard connector
+SRC_MAP_CHECK,edge,E40,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,Camden Yards to Howard & Pratt connector
+SRC_MAP_CHECK,edge,E41,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,Charles & Saratoga to Howard & Saratoga connector
+SRC_MAP_CHECK,edge,E42,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,Charles & Madison to Eutaw & Madison connector
+SRC_MAP_CHECK,edge,E43,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,Charles & Chase to Eutaw & Biddle connector
+SRC_MAP_CHECK,edge,E44,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,Charles & North to Eutaw & Biddle connector
+SRC_MAP_CHECK,edge,E45,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,Howard & Pratt to Paca & Pratt connector
+SRC_MAP_CHECK,edge,E46,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,Charles & Lombard to Light & Pratt connector
+SRC_MAP_CHECK,edge,E47,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,Centre Street to Howard & Saratoga connector
+SRC_MAP_CHECK,edge,E48,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,Charles Center to Howard & Fayette connector
+SRC_MAP_CHECK,edge,E49,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,Convention Center to Howard & Pratt connector
+E50,SRC_MAP_CHECK,edge,E50,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,Parallel bus service on Penn Station Bus Bay A to Charles & North
+SRC_MAP_CHECK,edge,E51,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,Eutaw & Biddle to Fulton & North connector
+SRC_MAP_CHECK,edge,E52,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,Charles & Pratt to Pratt & President connector
+SRC_MAP_CHECK,edge,E53,Transit Schedule & Map Check,https://maps.google.com/,2026-12-03,Point-to-point transit check,Penn Station Bus Bay A to Charles & Mount Royal connector

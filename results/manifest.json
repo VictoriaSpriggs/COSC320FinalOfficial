@@ -1,0 +1,42 @@
+{
+  "project": "COSC 320 Fall 2026 Final Project",
+  "author": "Victoria Marie Spriggs",
+  "python_version": "3.12.3",
+  "random_seeds": {
+    "random_tests": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124
+    ],
+    "scenario_seed": 320
+  },
+  "artifacts": [
+    "results/graph_summary.json",
+    "results/routing_results.csv",
+    "results/resilience_results.csv",
+    "results/scenario_results.csv"
+  ],
+  "regenerate_command": "python build_results.py"
+}

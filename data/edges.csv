@@ -1,0 +1,54 @@
+edge_id,u,v,direction,mode,travel_time_min,value_type,source_id,retrieval_date,derivation
+E01,V01,V02,bidirectional,light_rail,2.0,published,SRC_MTA_LRL,2026-12-03,MTA Light RailLink Penn-Camden spur timetable runtime
+E02,V02,V03,bidirectional,light_rail,3.0,published,SRC_MTA_LRL,2026-12-03,MTA Light RailLink timetable stop-to-stop runtime
+E03,V03,V04,bidirectional,light_rail,2.0,published,SRC_MTA_LRL,2026-12-03,MTA Light RailLink timetable stop-to-stop runtime
+E04,V04,V05,bidirectional,light_rail,2.0,published,SRC_MTA_LRL,2026-12-03,MTA Light RailLink timetable stop-to-stop runtime
+E05,V05,V06,bidirectional,light_rail,3.0,published,SRC_MTA_LRL,2026-12-03,MTA Light RailLink timetable stop-to-stop runtime
+E06,V06,V07,bidirectional,light_rail,2.0,published,SRC_MTA_LRL,2026-12-03,MTA Light RailLink timetable stop-to-stop runtime
+E07,V07,V08,bidirectional,light_rail,1.5,published,SRC_MTA_LRL,2026-12-03,MTA Light RailLink timetable stop-to-stop runtime
+E08,V08,V09,bidirectional,light_rail,2.0,published,SRC_MTA_LRL,2026-12-03,MTA Light RailLink timetable stop-to-stop runtime
+E09,V09,V10,bidirectional,light_rail,2.0,published,SRC_MTA_LRL,2026-12-03,MTA Light RailLink timetable stop-to-stop runtime
+E10,V01,V11,bidirectional,bus,2.0,assumed,SRC_WALK_XFER,2026-12-03,Assumed station concourse to Bus Bay A pedestrian transfer
+E11,V11,V12,one-way,bus,3.0,published,SRC_MTA_BUS,2026-12-03,MTA CityLink Silver / LocalLink northbound Charles St runtime
+E12,V12,V13,one-way,bus,4.0,published,SRC_MTA_BUS,2026-12-03,MTA LocalLink 51 / CityLink Silver southbound Charles St runtime
+E13,V13,V14,one-way,bus,2.5,published,SRC_MTA_BUS,2026-12-03,MTA CityLink Silver southbound Charles St runtime
+E14,V14,V15,one-way,bus,2.0,published,SRC_MTA_BUS,2026-12-03,MTA CityLink Silver southbound Charles St runtime
+E15,V15,V16,one-way,bus,3.5,published,SRC_MTA_BUS,2026-12-03,MTA CityLink Silver southbound Charles St runtime
+E16,V16,V17,one-way,bus,3.0,published,SRC_MTA_BUS,2026-12-03,MTA CityLink Silver southbound Charles St runtime
+E17,V17,V18,one-way,bus,1.5,published,SRC_MTA_BUS,2026-12-03,MTA CityLink Silver southbound Charles St runtime
+E18,V18,V19,one-way,bus,1.5,published,SRC_MTA_BUS,2026-12-03,MTA CityLink Silver southbound Charles St runtime
+E19,V19,V20,bidirectional,bus,2.0,published,SRC_MTA_BUS,2026-12-03,MTA CityLink Navy / Orange Pratt St segment runtime
+E20,V03,V13,bidirectional,bus,4.0,estimated,SRC_MAP_CHECK,2026-12-03,Derived via MTA LocalLink 51 Mount Royal Ave cross-corridor schedule
+E21,V04,V14,bidirectional,bus,3.0,estimated,SRC_MAP_CHECK,2026-12-03,Derived via Biddle/Chase cross-corridor transit check
+E22,V05,V15,bidirectional,bus,2.5,estimated,SRC_MAP_CHECK,2026-12-03,Derived via Centre/Madison cross-corridor transit check
+E23,V08,V17,bidirectional,bus,2.0,assumed,SRC_WALK_XFER,2026-12-03,Assumed CBD station-to-stop transfer walk between Howard and Charles
+E24,V06,V22,bidirectional,bus,2.5,estimated,SRC_MAP_CHECK,2026-12-03,Derived via Lexington Market to Howard & Fayette transit check
+E25,V21,V22,bidirectional,bus,2.5,published,SRC_MTA_BUS,2026-12-03,MTA LocalLink 94 Howard St segment runtime
+E26,V22,V23,bidirectional,bus,3.5,published,SRC_MTA_BUS,2026-12-03,MTA LocalLink 94 Howard St segment runtime
+E27,V26,V27,bidirectional,bus,3.0,published,SRC_MTA_BUS,2026-12-03,MTA CityLink Lime / LocalLink 91 Eutaw St runtime
+E28,V27,V28,bidirectional,bus,4.5,published,SRC_MTA_BUS,2026-12-03,MTA CityLink Lime / LocalLink 91 Eutaw St runtime
+E29,V28,V22,bidirectional,bus,1.5,estimated,SRC_MAP_CHECK,2026-12-03,Derived via CityLink Blue / Orange Fayette St connector
+E30,V06,V28,bidirectional,bus,2.0,estimated,SRC_MAP_CHECK,2026-12-03,Derived via Lexington Market to Eutaw & Fayette pedestrian/bus transfer
+E31,V06,V24,bidirectional,bus,3.0,estimated,SRC_MAP_CHECK,2026-12-03,Derived via CityLink Blue / Purple Baltimore-Paca transit check
+E32,V24,V25,bidirectional,bus,2.5,published,SRC_MTA_BUS,2026-12-03,MTA LocalLink 73 / 76 Paca St segment runtime
+E33,V10,V25,bidirectional,bus,3.0,estimated,SRC_MAP_CHECK,2026-12-03,Derived via Camden Yards to Paca & Pratt transit check
+E34,V19,V23,bidirectional,bus,3.5,estimated,SRC_MAP_CHECK,2026-12-03,Derived via CityLink Navy / Orange Pratt St segment check
+E35,V20,V29,bidirectional,bus,5.0,published,SRC_MTA_BUS,2026-12-03,MTA CityLink Navy / Orange Inner Harbor Pratt St runtime
+E36,V02,V30,bidirectional,bus,11.0,published,SRC_MTA_BUS,2026-12-03,MTA CityLink Gold North Ave crosstown runtime
+E37,V02,V12,bidirectional,bus,2.0,estimated,SRC_MAP_CHECK,2026-12-03,Derived via CityLink Gold North Ave to Charles & North check
+E38,V07,V17,bidirectional,bus,1.5,assumed,SRC_WALK_XFER,2026-12-03,Assumed Baltimore St station-to-stop transfer walk
+E39,V09,V18,bidirectional,bus,2.5,estimated,SRC_MAP_CHECK,2026-12-03,Derived via Lombard St eastbound bus connector check
+E40,V10,V23,bidirectional,bus,3.0,estimated,SRC_MAP_CHECK,2026-12-03,Derived via Camden Yards to Howard & Pratt transit check
+E41,V16,V21,bidirectional,bus,3.0,estimated,SRC_MAP_CHECK,2026-12-03,Derived via CityLink Purple Saratoga St cross-street check
+E42,V15,V27,bidirectional,bus,4.0,estimated,SRC_MAP_CHECK,2026-12-03,Derived via Madison/Monument cross-street transit check
+E43,V14,V26,bidirectional,bus,4.5,estimated,SRC_MAP_CHECK,2026-12-03,Derived via Biddle/Chase cross-street transit check
+E44,V12,V26,bidirectional,bus,5.0,estimated,SRC_MAP_CHECK,2026-12-03,Derived via North/Eutaw local bus connector check
+E45,V23,V25,bidirectional,bus,2.5,estimated,SRC_MAP_CHECK,2026-12-03,Derived via CityLink Navy / Orange Pratt St west connector
+E46,V18,V20,bidirectional,bus,2.0,estimated,SRC_MAP_CHECK,2026-12-03,Derived via Lombard/Light Inner Harbor loop check
+E47,V05,V21,bidirectional,bus,3.5,estimated,SRC_MAP_CHECK,2026-12-03,Derived via Centre St to Howard & Saratoga connector check
+E48,V08,V22,bidirectional,bus,3.0,estimated,SRC_MAP_CHECK,2026-12-03,Derived via CityLink Blue / Orange Fayette St check
+E49,V09,V23,bidirectional,bus,3.5,estimated,SRC_MAP_CHECK,2026-12-03,Derived via Convention Center to Howard & Pratt check
+E50,V11,V12,bidirectional,bus,3.5,estimated,SRC_MAP_CHECK,2026-12-03,Parallel CityLink Gold / LocalLink 51 service record on Penn-North link
+E51,V26,V30,bidirectional,bus,8.5,estimated,SRC_MAP_CHECK,2026-12-03,Derived via CityLink Lime / Gold northwest connector check
+E52,V19,V29,bidirectional,bus,4.5,estimated,SRC_MAP_CHECK,2026-12-03,Derived via Pratt St express/local harbor connector check
+E53,V11,V13,bidirectional,bus,6.0,estimated,SRC_MAP_CHECK,2026-12-03,Derived via LocalLink 51 Penn Station to Charles & Mount Royal

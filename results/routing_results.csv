@@ -1,0 +1,5 @@
+question_id,origin,destination,rationale,path,dijkstra_cost,recomputed_cost,exact_match
+Q1_cross_mode,V01,V20,Cross-mode Penn Station to Inner Harbor trip,V01 -> V02 -> V03 -> V04 -> V05 -> V06 -> V07 -> V17 -> V18 -> V20,19.0,19.0,True
+Q2_corridor_span,V30,V29,West-to-east corridor trip,V30 -> V26 -> V27 -> V28 -> V06 -> V07 -> V17 -> V18 -> V19 -> V29,29.0,29.0,True
+Q3_hub_access,V02,V10,North Ave to Camden Yards via central corridor,V02 -> V03 -> V04 -> V05 -> V06 -> V07 -> V08 -> V09 -> V10,17.5,17.5,True
+Q4_alt_paths,V04,V19,Cultural Center to Charles & Pratt,V04 -> V05 -> V06 -> V07 -> V17 -> V18 -> V19,11.5,11.5,True

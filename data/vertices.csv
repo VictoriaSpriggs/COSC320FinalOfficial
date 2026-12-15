@@ -1,0 +1,31 @@
+vertex_id,name,stop_type,modes_served,lat,lon
+V01,Baltimore Penn Station,light_rail,light_rail|bus,39.3072,-76.6156
+V02,North Ave Light Rail,light_rail,light_rail|bus,39.3112,-76.6164
+V03,Mount Royal / MICA,transfer_point,light_rail|bus,39.3036,-76.6214
+V04,Cultural Center,light_rail,light_rail|bus,39.3016,-76.6167
+V05,Centre Street,light_rail,light_rail|bus,39.2977,-76.6162
+V06,Lexington Market,light_rail,light_rail|bus,39.2908,-76.6219
+V07,University Center / Baltimore St,light_rail,light_rail|bus,39.2886,-76.6169
+V08,Charles Center,light_rail,light_rail|bus,39.2882,-76.6154
+V09,Convention Center,light_rail,light_rail|bus,39.2862,-76.6177
+V10,Camden Yards,light_rail,light_rail|bus,39.2842,-76.6218
+V11,Penn Station Bus Bay A,bus_stop,bus,39.3075,-76.6152
+V12,Charles & North,bus_stop,bus,39.3106,-76.6155
+V13,Charles & Mount Royal,bus_stop,bus,39.3039,-76.6158
+V14,Charles & Chase,bus_stop,bus,39.3005,-76.6157
+V15,Charles & Madison,bus_stop,bus,39.2981,-76.6156
+V16,Charles & Saratoga,bus_stop,bus,39.2927,-76.6155
+V17,Charles & Baltimore,bus_stop,bus,39.2883,-76.6153
+V18,Charles & Lombard,bus_stop,bus,39.2866,-76.6153
+V19,Charles & Pratt,bus_stop,bus,39.2856,-76.6153
+V20,Light & Pratt (Inner Harbor),bus_stop,bus,39.2855,-76.6134
+V21,Howard & Saratoga,bus_stop,bus,39.2929,-76.6194
+V22,Howard & Fayette,bus_stop,bus,39.2903,-76.6201
+V23,Howard & Pratt,bus_stop,bus,39.2858,-76.6203
+V24,Paca & Baltimore,bus_stop,bus,39.2891,-76.6231
+V25,Paca & Pratt,bus_stop,bus,39.2861,-76.6233
+V26,Eutaw & Biddle,bus_stop,bus,39.3018,-76.6238
+V27,Eutaw & Madison,bus_stop,bus,39.2984,-76.6224
+V28,Eutaw & Fayette,bus_stop,bus,39.2905,-76.6217
+V29,Pratt & President,bus_stop,bus,39.2854,-76.6061
+V30,Fulton & North (West Connector),transfer_point,light_rail|bus,39.3118,-76.6462
