@@ -2,4 +2,4 @@
 
 - **AI Tools Used:** Gemini
 - **Tasks Assisted:** Repository organization.
-- **Verification:** Every transit vertex, physical connection, travel time, source record, algorithm implementation, mathematical proof, test assertion, and application feature was independently reviewed, executed locally, and verified against authoritative schedules, map checks, and independent brute-force checks.
+- **Verification:** Every transit vertex, physical connection, travel time, source record, algorithm implementation, mathematical proof, test assertion, and application feature was independently reviewed, executed locally, and verified against authoritative schedules, map checks, and brute-force checks.
