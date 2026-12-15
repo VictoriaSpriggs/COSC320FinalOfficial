@@ -1,6 +1,6 @@
 # Contributions Statement
 
-- **Student:** Victoria Marie Spriggs (Solo)
+- **Student:** Victoria Spriggs 
 - **Assigned & Completed Work:**
   - Data acquisition protocol, canonical transit datasets, row-level provenance log, and data quality analysis (`data/vertices.csv`, `data/edges.csv`, `data/source_log.csv`, `data/DATA_QUALITY.md`)
   - Graph data model, canonical CSV loader, adjacency list/matrix builder, and simple undirected projection (`src/graph.py`)
